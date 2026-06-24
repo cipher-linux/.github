@@ -37,7 +37,7 @@ Comfort first, learning second, security third.
 
 - 📦 [Main repository](https://github.com/cipher-linux/cipher-linux)
 - 📋 Roadmap and curriculum — coming soon
-- 🤝 [Contributing guide](https://github.com/cipher-linux/cipher-linux/blob/main/CONTRIBUTING.md)
+- 🤝 [Contributing guide](https://github.com/cipher-linux/.github/blob/main/profile/CONTRIBUTING.md)
 
 ---
 
